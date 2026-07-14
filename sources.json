@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {"company": "Google",               "adapter": "google",     "params": {"q": "\"data center\""}},
+    {"company": "Amazon/AWS",           "adapter": "amazon",     "params": {"query": "data center"}},
+    {"company": "NVIDIA",               "adapter": "workday",    "params": {"tenant": "nvidia", "wd": "wd5", "site": "NVIDIAExternalCareerSite", "query": "data center"}},
+    {"company": "TikTok",               "adapter": "tiktok",     "params": {"query": "data center"}},
+    {"company": "CoreWeave",            "adapter": "greenhouse", "params": {"board": "coreweave"}},
+    {"company": "Nebius",               "adapter": "greenhouse", "params": {"board": "nebius"}},
+    {"company": "Anthropic",            "adapter": "greenhouse", "params": {"board": "anthropic"}},
+    {"company": "xAI",                  "adapter": "greenhouse", "params": {"board": "xai"}},
+    {"company": "Together AI",          "adapter": "greenhouse", "params": {"board": "togetherai"}},
+    {"company": "EdgeConneX",           "adapter": "greenhouse", "params": {"board": "edgeconnex"}},
+    {"company": "OpenAI",               "adapter": "ashby",      "params": {"org": "openai"}},
+    {"company": "Crusoe",               "adapter": "ashby",      "params": {"org": "crusoe"}},
+    {"company": "Lambda",               "adapter": "ashby",      "params": {"org": "lambda"}},
+    {"company": "Aligned Data Centers", "adapter": "workday",    "params": {"tenant": "aligneddc", "wd": "wd12", "site": "aligneddc", "query": ""}},
+    {"company": "CyrusOne",             "adapter": "workday",    "params": {"tenant": "cyrusone", "wd": "wd1", "site": "CyrusOneCareerPortal", "query": ""}}
+  ],
+  "backlog": [
+    {"company": "Equinix",       "note": "Phenom 平台，widgets API 需要 cookie 握手，待逆向"},
+    {"company": "Voltage Park",  "note": "Ashby 托管页存在但公开 posting-api 未开放"},
+    {"company": "Microsoft",     "note": "gcsservices API 拒绝匿名请求，待换姿势"},
+    {"company": "Digital Realty","note": "Oracle HCM (hdep.fa.us2.oraclecloud.com site CX)，REST 接口待验证"},
+    {"company": "QTS / Vantage / Switch / STACK / Flexential", "note": "官网 403 防护，ATS 未识别"},
+    {"company": "Meta / LinkedIn / Indeed", "note": "反爬严格，按用户要求不做"}
+  ]
+}
